@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Emergency SOS",
+    "slug": "emergency-sos-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "backgroundColor": "#ffffff",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "SEND_SMS"
+      ]
+    },
+    "web": {
+      "bundler": "webpack"
+    }
+  }
+}
